@@ -1,6 +1,6 @@
 # Marktplaats Watcher agent plugins
 
-**Marktplaats Watcher closes on 1 January 2027 at 00:00 Amsterdam time. New sign-ups are closed.**
+**Marktplaats Watcher closes on 1 January 2027 at 00:00 Amsterdam time. New registrations are closed. All stored customer data is scheduled for deletion on 8 January 2027.** The instructions below work for existing users until then and stay here as a record.
 
 These plugins help Claude Code and Codex use Marktplaats Watcher's remote MCP server.
 
